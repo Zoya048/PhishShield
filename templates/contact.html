@@ -1,0 +1,152 @@
+{% extends "layout.html" %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h1 class="display-4 fw-bold">
+            Contact Us
+        </h1>
+
+        <p class="lead text-secondary">
+            We'd love to hear from you. Reach out if you have any questions,
+            feedback, or suggestions regarding PhishShield.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Contact Details -->
+
+        <div class="col-lg-4">
+
+            <div class="card h-100 shadow p-4">
+
+                <h3 class="mb-4">
+                    Get in Touch
+                </h3>
+
+                <hr>
+
+                <h5>Email</h5>
+
+                <p>
+                    <a href="mailto:mirzahashem@gmail.com" class="text-decoration-none">
+                        mirzahashem@gmail.com
+                    </a>
+                </p>
+
+                <hr>
+
+                <h5>Project</h5>
+
+                <p>
+                    PhishShield
+                    <br>
+                    AI Powered Phishing Detection Platform
+                </p>
+
+                <hr>
+
+                <h5>Response Time</h5>
+
+                <p>
+                    Usually within 24 hours.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <div class="col-lg-8">
+
+            <div class="card shadow p-4">
+
+                <h3 class="mb-4">
+                    Send a Message
+                </h3>
+
+                <form>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="form-label">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Enter your name">
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="form-label">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                class="form-control"
+                                placeholder="Enter your email">
+
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            placeholder="Enter subject">
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Message
+                        </label>
+
+                        <textarea
+                            rows="6"
+                            class="form-control"
+                            placeholder="Type your message here..."></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

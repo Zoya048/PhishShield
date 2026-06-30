@@ -1,0 +1,280 @@
+{% extends "layout.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+
+<section class="text-center py-5">
+
+    <h1 class="display-3 fw-bold">
+
+        PhishShield
+
+    </h1>
+
+    <p class="lead text-light mt-3">
+
+        Smart Phishing Detection Platform
+
+    </p>
+
+    <p class="text-secondary">
+
+        Protect yourself from suspicious websites by analyzing URLs in seconds.
+
+    </p>
+
+</section>
+
+<!-- URL Checker -->
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-8">
+
+        <div class="card shadow-lg p-4">
+
+            <h3 class="text-center mb-4">
+
+                Scan a Website
+
+            </h3>
+
+            <form method="POST">
+
+                <div class="input-group input-group-lg">
+
+                    <input
+                        type="text"
+                        name="website"
+                        class="form-control"
+                        placeholder="https://example.com"
+                        required>
+
+                    <button
+                        class="btn btn-primary"
+                        type="submit">
+
+                        Scan
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Result -->
+
+{% if result %}
+
+<div class="row justify-content-center mt-5">
+
+    <div class="col-lg-8">
+
+        {% if result == "Safe Website" %}
+
+        <div class="alert alert-success shadow">
+
+            <h4>Website is Safe</h4>
+
+            <hr>
+
+            <p><strong>URL:</strong> {{ website }}</p>
+
+            <p><strong>Confidence:</strong> {{ confidence }}</p>
+
+            <p><strong>Risk Level:</strong> {{ risk }}</p>
+
+        </div>
+
+        {% elif result == "Suspicious Website" %}
+
+        <div class="alert alert-warning shadow">
+
+            <h4>Suspicious Website</h4>
+
+            <hr>
+
+            <p><strong>URL:</strong> {{ website }}</p>
+
+            <p><strong>Confidence:</strong> {{ confidence }}</p>
+
+            <p><strong>Risk Level:</strong> {{ risk }}</p>
+
+        </div>
+
+        {% else %}
+
+        <div class="alert alert-danger shadow">
+
+            <h4>Phishing Website Detected</h4>
+
+            <hr>
+
+            <p><strong>URL:</strong> {{ website }}</p>
+
+            <p><strong>Confidence:</strong> {{ confidence }}</p>
+
+            <p><strong>Risk Level:</strong> {{ risk }}</p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endif %}
+
+<!-- Features -->
+
+<section class="mt-5">
+
+    <div class="text-center mb-4">
+
+        <h2>
+
+            Why Choose PhishShield?
+
+        </h2>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card shadow h-100 p-4 text-center">
+
+                <h4>
+
+                    Fast Detection
+
+                </h4>
+
+                <p>
+
+                    Analyze website URLs instantly and receive results within seconds.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow h-100 p-4 text-center">
+
+                <h4>
+
+                    Smart Analysis
+
+                </h4>
+
+                <p>
+
+                    Detect suspicious URLs using multiple phishing detection techniques.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow h-100 p-4 text-center">
+
+                <h4>
+
+                    Secure Browsing
+
+                </h4>
+
+                <p>
+
+                    Stay protected from phishing attacks while browsing the internet.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- How It Works -->
+
+<section class="mt-5">
+
+    <div class="card shadow-lg p-5">
+
+        <h2 class="text-center mb-4">
+
+            How It Works
+
+        </h2>
+
+        <div class="row text-center">
+
+            <div class="col-md-4">
+
+                <h1>1</h1>
+
+                <h5>Enter URL</h5>
+
+                <p>
+
+                    Paste the website URL you want to analyze.
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h1>2</h1>
+
+                <h5>Analyze</h5>
+
+                <p>
+
+                    PhishShield checks the URL using intelligent detection rules.
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h1>3</h1>
+
+                <h5>Get Result</h5>
+
+                <p>
+
+                    Receive the prediction, confidence score and risk level.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
